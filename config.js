@@ -3,7 +3,7 @@ const { existsSync } = require('fs')
 if (existsSync('config.env')) require('dotenv').config({ path: './config.env' })
 
 module.exports = { kord_ai-j4xWKr2DBwLzxHRe
-    SESSION_ID: process.env.SESSION_ID || '',
+    SESSION_ID: process.env.SESSION_ID || 'kord_ai-j4xWKr2DBwLzxHRe',
     OWNER_NUMBER: process.env.OWNER_NUMBER || "2348158941543",
     WORKTYPE: process.env.WORKTYPE || "private",
     PREFIX: process.env.PREFIX || "[.]",
